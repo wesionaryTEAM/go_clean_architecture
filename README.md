@@ -2,6 +2,15 @@
 
 Clean Architecture with [Gin Web Framework](https://github.com/gin-gonic/gin)
 
+## Table of Contents
+
+- [Features](#features-star)
+- [Linter setup](#linter-setup)
+- [Run application](#run-application)
+- [Folder Structure](#folder-structure-file_folder)
+- [Running Migrations](#-running-migrations)
+- [Testing](#testing)
+
 ## Features :star:
 
 -   Clean Architecture written in Go
